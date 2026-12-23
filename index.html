@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dom Graffiti | Vandré Oliveira, graffiti e murais em São Paulo</title>
-<meta name="claude:search" content="Site de portfólio do artista Dom Graffiti SP, da Zona Leste de São Paulo, todo em preto e branco e sem animação. Abre com o nome escrito numa letra de pichação, alta, reta e de ponta, como tag reto paulista, e a frase a arte da pichação. Tem quatro pastas de fotos, letras, elementos, murais e tribal, com foto ampliada, biografia com trajetória, serviços, entre eles trabalho comercial personalizado e pintura em chapa, uma parte com fotos do Dom trabalhando de rapel, com orçamento direto no WhatsApp, um pedido de orçamento que monta a mensagem, dicas de como fotografar a parede, o que muda o preço e perguntas frequentes. Também é um site de pichador, grafiteiro, artista urbano ou muralista.">
+<meta name="claude:search" content="Site de portfólio do artista Dom Graffiti SP, da Zona Leste de São Paulo, todo em preto e branco e sem animação. Abre com o nome escrito numa letra de pichação, alta, reta e de ponta, como tag reto paulista, e a frase a arte da pichação. Tem quatro pastas de fotos, letras, elementos, murais e tribal, com foto ampliada, biografia com trajetória, serviços, entre eles trabalho comercial personalizado e pintura em chapa, uma parte com fotos do Dom trabalhando de rapel, com orçamento direto no WhatsApp, um pedido de orçamento que monta a mensagem, dicas de como fotografar a parede, o que muda o preço, perguntas frequentes, uma caixa de mensagem e um espaço para avaliar o Dom, o site e o Heitor pelo WhatsApp. Também é um site de pichador, grafiteiro, artista urbano ou muralista.">
 <meta name="description" content="Vandré Oliveira, o Dom Graffiti, artista urbano da Zona Leste de São Paulo. Graffiti em muros, fachadas, portas de aço, chapas, interiores e veículos, trabalho no alto em rapel e cadeirinha e trabalho comercial personalizado. Orçamento pelo WhatsApp (11) 94469-0096.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M11 27V5l11 9v5z' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linejoin='miter'/%3E%3C/svg%3E">
@@ -358,6 +358,23 @@ html.carga-indo .carga{opacity:0;transition:opacity .35s ease}
   .no-alto-fotos figure:first-child{grid-column:1/-1}
   .no-alto .btn{width:100%}
 }
+/* caixa de mensagem e avaliações */
+.contato-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px);align-items:start;margin-top:clamp(56px,8vw,104px)}
+.contato-forms h3{font-size:clamp(1.9rem,3vw,2.5rem);margin:0 0 .35em}
+.contato-forms p{font-size:1rem;line-height:1.5;max-width:none;margin:0 0 22px}
+.contato-forms .pedido-erro{margin:0 0 20px}
+.contato-forms .nota{font-size:.92rem;margin:14px 0 0}
+.estrelas{display:flex;gap:4px}
+.estrelas input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.estrelas label{display:block;padding:3px;cursor:pointer;border-radius:6px;line-height:0}
+.estrelas svg{width:40px;height:40px;fill:#fff;stroke:#000;stroke-width:1.7;stroke-linejoin:round}
+.estrelas label:hover svg,.estrelas label:has(~ label:hover) svg{fill:#bdbdbd}
+.estrelas[data-nota="1"] label:nth-of-type(-n+1) svg,.estrelas[data-nota="2"] label:nth-of-type(-n+2) svg,.estrelas[data-nota="3"] label:nth-of-type(-n+3) svg,.estrelas[data-nota="4"] label:nth-of-type(-n+4) svg,.estrelas[data-nota="5"] label:nth-of-type(-n+5) svg{fill:#000}
+.estrelas input:focus-visible+label{outline:3px solid #000;outline-offset:1px}
+.form fieldset[aria-invalid="true"] .estrelas svg{stroke-dasharray:3 2}
+.nota-texto{margin:8px 0 0!important;font-weight:700;min-height:1.5em}
+@media (max-width:860px){.contato-forms{grid-template-columns:1fr}}
+@media (max-width:380px){.estrelas svg{width:34px;height:34px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Vandré Oliveira","url":"https://domgraffitisp.com.br/","alternateName":["Dom Graffiti","Dom Graffiti SP"],"jobTitle":"Artista urbano","telephone":"+55 11 94469-0096","sameAs":["https://www.instagram.com/dom_graffitisp/"],"address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"knowsAbout":["Graffiti","Muralismo","Arte urbana"]}
@@ -375,6 +392,7 @@ html.carga-indo .carga{opacity:0;transition:opacity .35s ease}
 </div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 2.6l2.85 5.95 6.55.85-4.8 4.55 1.22 6.5L12 17.3l-5.82 3.15 1.22-6.5-4.8-4.55 6.55-.85z"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.6" cy="6.4" r="1.4"/></symbol>
 </svg>
 <a class="pulo" href="#conteudo">Pular para o conteúdo</a>
@@ -626,6 +644,35 @@ html.carga-indo .carga{opacity:0;transition:opacity .35s ease}
           <a class="btn btn-contorno" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>@dom_graffitisp</a>
         </div>
       </div>
+    </div>
+    <div class="caixa contato-forms">
+      <form class="form" id="form-msg" novalidate aria-labelledby="t-msg">
+        <h3 id="t-msg">Caixa de mensagem</h3>
+        <p>Escreva sua mensagem. Ela abre no seu WhatsApp, pronta para mandar ao Dom.</p>
+        <label class="campo"><span class="rot">Seu nome <span class="opcional">(opcional)</span></span><input name="nome" autocomplete="name"></label>
+        <label class="campo"><span class="rot">Mensagem</span><textarea name="mensagem" required aria-describedby="msg-erro" placeholder="Ex.: Oi, Dom! Quero saber se você pinta em Guarulhos."></textarea></label>
+        <p class="pedido-erro" id="msg-erro" role="alert" hidden>Escreva a mensagem antes de enviar.</p>
+        <a class="btn btn-preto" id="msg-enviar" href="https://wa.me/5511944690096" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Enviar mensagem pelo WhatsApp</a>
+        <p class="nota">O site não guarda nada. A mensagem só chega ao Dom quando você enviar no WhatsApp.</p>
+      </form>
+      <form class="form" id="form-aval" novalidate aria-labelledby="t-aval">
+        <h3 id="t-aval">Avaliações</h3>
+        <p>Já viu o trabalho do Dom de perto ou gostou do site? Deixe sua nota.</p>
+        <fieldset class="grupo-alvo">
+          <legend>O que você quer avaliar?</legend>
+          <div class="chips"><label class="chip"><input type="radio" name="alvo" value="dom"><span>O artista, Dom</span></label><label class="chip"><input type="radio" name="alvo" value="site"><span>O site</span></label><label class="chip"><input type="radio" name="alvo" value="heitor"><span>O Heitor, que fez o site</span></label></div>
+        </fieldset>
+        <fieldset class="grupo-nota">
+          <legend>Sua nota</legend>
+          <div class="estrelas"><input type="radio" name="nota" id="nota-1" value="1"><label for="nota-1" title="1 de 5"><svg aria-hidden="true"><use href="#i-estrela"/></svg><span class="so-leitor">1 estrela</span></label><input type="radio" name="nota" id="nota-2" value="2"><label for="nota-2" title="2 de 5"><svg aria-hidden="true"><use href="#i-estrela"/></svg><span class="so-leitor">2 estrelas</span></label><input type="radio" name="nota" id="nota-3" value="3"><label for="nota-3" title="3 de 5"><svg aria-hidden="true"><use href="#i-estrela"/></svg><span class="so-leitor">3 estrelas</span></label><input type="radio" name="nota" id="nota-4" value="4"><label for="nota-4" title="4 de 5"><svg aria-hidden="true"><use href="#i-estrela"/></svg><span class="so-leitor">4 estrelas</span></label><input type="radio" name="nota" id="nota-5" value="5"><label for="nota-5" title="5 de 5"><svg aria-hidden="true"><use href="#i-estrela"/></svg><span class="so-leitor">5 estrelas</span></label></div>
+          <p class="nota-texto" id="nota-texto" aria-live="polite"></p>
+        </fieldset>
+        <label class="campo"><span class="rot">Comentário <span class="opcional">(opcional)</span></span><textarea name="comentario" placeholder="Conte o que achou."></textarea></label>
+        <label class="campo"><span class="rot">Seu nome <span class="opcional">(opcional)</span></span><input name="nome" autocomplete="name"></label>
+        <p class="pedido-erro" id="aval-erro" role="alert" hidden></p>
+        <a class="btn btn-preto" id="aval-enviar" href="https://wa.me/5511944690096" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span>Enviar avaliação pelo WhatsApp</span></a>
+        <p class="nota">A avaliação do Dom vai para o WhatsApp do Dom. A do site e a do Heitor vão para o WhatsApp do Heitor. O site não guarda nada.</p>
+      </form>
     </div>
   </section>
 </main>
@@ -965,6 +1012,73 @@ html.carga-indo .carga{opacity:0;transition:opacity .35s ease}
     const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
     if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) mostrar(i + (dx < 0 ? 1 : -1));
   });
+})();
+
+/* Caixa de mensagem e avaliações: montam o texto e abrem no WhatsApp. Nada é guardado. */
+(() => {
+  const DOM = "5511944690096", HEITOR = "5511945058269";
+  const wa = (fone, linhas) => "https://wa.me/" + fone + "?text=" + encodeURIComponent(linhas.join("\n"));
+  const val = (f, n) => (f.elements[n] && f.elements[n].value || "").trim();
+  const ligar = (f, botao, ok, montar) => {
+    const atualizar = () => { botao.href = montar(); };
+    f.addEventListener("input", atualizar);
+    f.addEventListener("change", atualizar);
+    botao.addEventListener("click", e => { if (!ok()) { e.preventDefault(); return; } botao.href = montar(); });
+    f.addEventListener("submit", e => { e.preventDefault(); botao.click(); });
+    atualizar();
+  };
+  const fm = document.getElementById("form-msg");
+  if (fm) {
+    const erro = document.getElementById("msg-erro"), caixa = fm.elements.mensagem;
+    ligar(fm, document.getElementById("msg-enviar"), () => {
+      if (val(fm, "mensagem")) return true;
+      erro.hidden = false; caixa.setAttribute("aria-invalid", "true"); caixa.focus(); return false;
+    }, () => {
+      if (val(fm, "mensagem")) { erro.hidden = true; caixa.removeAttribute("aria-invalid"); }
+      const l = ["Olá, Dom! Mensagem pelo site:", "", val(fm, "mensagem")];
+      if (val(fm, "nome")) l.push("", "Meu nome: " + val(fm, "nome"));
+      return wa(DOM, l);
+    });
+  }
+  const fa = document.getElementById("form-aval");
+  if (fa) {
+    const erro = document.getElementById("aval-erro"), botao = document.getElementById("aval-enviar");
+    const estrelas = fa.querySelector(".estrelas"), texto = document.getElementById("nota-texto");
+    const gAlvo = fa.querySelector(".grupo-alvo"), gNota = fa.querySelector(".grupo-nota");
+    const marcado = n => { const e = fa.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; };
+    const ABRE = {
+      dom: [DOM, "Olá, Dom! Vim pelo site e quero deixar uma avaliação do seu trabalho.", "para o Dom"],
+      site: [HEITOR, "Olá, Heitor! Quero deixar uma avaliação do site do Dom Graffiti SP.", "para o Heitor"],
+      heitor: [HEITOR, "Olá, Heitor! Vi o site do Dom Graffiti SP e quero deixar uma avaliação do seu trabalho.", "para o Heitor"]
+    };
+    const falta = () => [!marcado("alvo") && "o que você quer avaliar", !marcado("nota") && "a nota, de 1 a 5 estrelas"].filter(Boolean);
+    ligar(fa, botao, () => {
+      const f = falta();
+      if (!f.length) return true;
+      erro.textContent = "Escolha " + f.join(" e ") + ".";
+      erro.hidden = false;
+      if (!marcado("alvo")) gAlvo.setAttribute("aria-invalid", "true");
+      if (!marcado("nota")) gNota.setAttribute("aria-invalid", "true");
+      fa.querySelector(!marcado("alvo") ? 'input[name="alvo"]' : 'input[name="nota"]').focus();
+      return false;
+    }, () => {
+      const alvo = marcado("alvo"), nota = +marcado("nota");
+      estrelas.dataset.nota = nota || "";
+      texto.textContent = nota ? nota + " de 5" : "";
+      if (alvo) gAlvo.removeAttribute("aria-invalid");
+      if (nota) gNota.removeAttribute("aria-invalid");
+      const resta = falta();
+      if (!resta.length) erro.hidden = true;
+      else if (!erro.hidden) erro.textContent = "Escolha " + resta.join(" e ") + ".";
+      const [fone, abre, para] = ABRE[alvo] || ABRE.dom;
+      botao.querySelector("span").textContent = alvo ? "Enviar avaliação " + para : "Enviar avaliação pelo WhatsApp";
+      const l = [abre];
+      if (nota) l.push("Nota: " + "★".repeat(nota) + "☆".repeat(5 - nota) + " (" + nota + " de 5)");
+      if (val(fa, "comentario")) l.push("Comentário: " + val(fa, "comentario"));
+      if (val(fa, "nome")) l.push("Meu nome: " + val(fa, "nome"));
+      return wa(fone, l);
+    });
+  }
 })();
 
 /* Pedido de orçamento: monta a mensagem e abre no WhatsApp. Nada é guardado. */
