@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dom Graffiti | Vandré Oliveira, graffiti e murais em São Paulo</title>
+<meta name="claude:search" content="Site de portfólio do artista Dom Graffiti SP, da Zona Leste de São Paulo, todo em preto e branco e sem animação. Abre com o nome escrito numa letra de pichação, alta, reta e de ponta, como tag reto paulista, e a frase a arte da pichação. Tem três pastas de fotos, letras, elementos e murais, com foto ampliada, biografia com trajetória, serviços, entre eles trabalho comercial personalizado e pintura em chapa, com orçamento direto no WhatsApp, um pedido de orçamento que monta a mensagem, dicas de como fotografar a parede, o que muda o preço e perguntas frequentes. Também é um site de pichador, grafiteiro, artista urbano ou muralista.">
+<meta name="description" content="Vandré Oliveira, o Dom Graffiti, artista urbano da Zona Leste de São Paulo. Graffiti em muros, fachadas, portas de aço, chapas, interiores e veículos, trabalho no alto em rapel e cadeirinha e trabalho comercial personalizado. Orçamento pelo WhatsApp (11) 94469-0096.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M11 27V5l11 9v5z' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linejoin='miter'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dom Graffiti SP | Vandré Oliveira">
+<meta property="og:description" content="Dom Graffiti SP, a arte da pichação. Letras, elementos e murais em muros, fachadas, portas de aço e interiores. Zona Leste de São Paulo, na rua desde 1995.">
+<meta property="og:image" content="https://domgraffitisp.com.br/img/site/pilar-900.jpg">
+<meta property="og:url" content="https://domgraffitisp.com.br/">
+<link rel="canonical" href="https://domgraffitisp.com.br/">
+<link rel="preload" href="fonts/pixo-dom.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Pixo Dom";src:url(fonts/pixo-dom.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{
+  --pixo:"Pixo Dom",Impact,"Arial Narrow",sans-serif;
+  --texto:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --largura:1240px;--borda:clamp(20px,4vw,48px);--espaco:clamp(72px,10vw,128px);
+  --tinta:0 0 1px rgba(0,0,0,.55),0 0 7px rgba(0,0,0,.16);
+  --tinta-branca:0 0 1px rgba(255,255,255,.6),0 0 7px rgba(255,255,255,.18);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;font-family:var(--texto);font-size:1.0625rem;line-height:1.6;color:#000;background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid #000;outline-offset:3px}
+.escuro :focus-visible,.escuro:focus-visible,dialog :focus-visible{outline-color:#fff}
+.caixa{max-width:var(--largura);margin:0 auto;padding:0 var(--borda)}
+.pulo{position:absolute;left:12px;top:-80px;z-index:50;background:#000;color:#fff;padding:10px 16px;font-weight:700;border-radius:8px;text-decoration:none}
+.pulo:focus{top:12px}
+.so-leitor{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ico{width:1.25em;height:1.25em;flex:none;fill:currentColor}
+
+/* a letra de pichação: alta, reta, de ponta */
+h1,h2,h3,.logo,.pasta-frente strong,.frase{font-family:var(--pixo);font-weight:400;font-kerning:none;text-transform:uppercase}
+h2{font-size:clamp(2.7rem,6.4vw,5rem);line-height:1.02;margin:0;text-shadow:var(--tinta);overflow-wrap:break-word}
+h3{font-size:clamp(2rem,3.4vw,2.7rem);line-height:1.02;margin:0 0 .5em;text-shadow:var(--tinta)}
+.escuro h2,.escuro h3,dialog h2{text-shadow:var(--tinta-branca)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:.95em 1.45em;border-radius:999px;font:700 1rem/1.15 var(--texto);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-preto{background:#000;color:#fff;border-color:#000}
+.btn-preto:hover{background:#fff;color:#000}
+.btn-contorno{border-color:#000;color:#000;background:transparent}
+.btn-contorno:hover{background:#000;color:#fff}
+.btn-branco{background:#fff;color:#000;border-color:#fff}
+.btn-branco:hover{background:#000;color:#fff}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:#fff;color:#000;border-bottom:2px solid #000}
+.topo-in{display:flex;align-items:center;gap:clamp(16px,3vw,40px);min-height:68px}
+.logo{font-size:2.1rem;line-height:1;color:#000;text-decoration:none;white-space:nowrap;padding-top:4px}
+.topo nav{display:flex;gap:clamp(14px,2.4vw,30px);margin-left:auto}
+.topo nav a{text-decoration:none;font-weight:600;font-size:.98rem;padding:6px 0;border-bottom:2px solid transparent}
+.topo nav a:hover{border-bottom-color:#000}
+.topo .btn{padding:.6em 1.1em;font-size:.95rem}
+
+/* herói: só a escrita na parede */
+.heroi{position:relative;background:#fff;overflow:hidden;padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px)}
+.heroi::before{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.16;mix-blend-mode:multiply}
+.heroi .caixa{position:relative}
+.nome{margin:0;font-size:min(calc((100vw - 2 * var(--borda)) / 6.06),calc((var(--largura) - 96px) / 6.06));line-height:1.04;white-space:nowrap;text-shadow:var(--tinta)}
+.frase{margin:.5em 0 0;font-size:clamp(1.15rem,1.9vw,1.55rem);line-height:1;letter-spacing:.06em;text-shadow:var(--tinta)}
+.heroi-pe{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end;margin-top:clamp(40px,6vw,72px);padding-top:clamp(24px,3vw,32px);border-top:2px solid #000}
+.lede{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.5;max-width:40ch;margin:0}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+
+/* pastas */
+.portfolio{background:#000;color:#fff;padding:var(--espaco) 0}
+.portfolio .intro{max-width:60ch;font-size:1.15rem;margin:.9em 0 clamp(40px,5vw,64px);color:rgba(255,255,255,.88)}
+.pastas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.pasta{position:relative;display:block;width:100%;text-decoration:none;color:#000;padding:clamp(96px,11vw,150px) 0 0;background:none;border:0;font:inherit;text-align:left;cursor:pointer}
+.pasta-costas{position:absolute;left:0;right:0;top:clamp(46px,5.4vw,72px);bottom:0;background:#c9c9c9;border-radius:0 14px 14px 14px}
+.pasta-costas::before{content:"";position:absolute;left:0;bottom:100%;width:30%;height:30px;background:#c9c9c9;border-radius:12px 12px 0 0}
+.pasta-fotos{position:absolute;left:19%;right:5%;top:0;bottom:30%}
+.pasta-fotos img{position:absolute;width:50%;aspect-ratio:4/3;object-fit:cover;border:5px solid #fff;border-radius:2px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.pasta-fotos img:nth-child(1){left:0;top:16%;rotate:-6deg}
+.pasta-fotos img:nth-child(2){left:25%;top:0;rotate:2deg;z-index:1}
+.pasta-fotos img:nth-child(3){right:0;top:12%;rotate:7deg}
+.pasta-fotos img:nth-child(n+4){display:none}
+.pasta-frente{position:relative;z-index:2;background:#fff;border-radius:6px 6px 14px 14px;padding:clamp(22px,3vw,34px);min-height:clamp(170px,17vw,220px);display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+.pasta-frente strong{font-size:clamp(2.6rem,4.6vw,3.6rem);line-height:1;color:#000;text-shadow:var(--tinta)}
+.pasta-frente span{display:block;margin-top:.55em;max-width:36ch;line-height:1.45}
+.pasta-frente .abrir{margin-top:1.1em;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.pasta:hover .abrir{text-decoration-thickness:4px}
+.pasta:focus-visible{outline-color:#fff;outline-offset:8px}
+@media (min-width:861px){
+  .pasta-murais{grid-column:1/-1}
+  .pasta-murais .pasta-costas::before{width:16%}
+  .pasta-murais .pasta-fotos{left:21%;right:3%}
+  .pasta-murais .pasta-fotos img{display:block;width:25%}
+  .pasta-murais .pasta-fotos img:nth-child(1){left:0;top:18%;rotate:-7deg}
+  .pasta-murais .pasta-fotos img:nth-child(4){left:18%;top:7%;rotate:-2deg;z-index:1}
+  .pasta-murais .pasta-fotos img:nth-child(2){left:37.5%;top:0;rotate:2deg;z-index:2}
+  .pasta-murais .pasta-fotos img:nth-child(5){left:57%;top:8%;rotate:5deg;z-index:1}
+  .pasta-murais .pasta-fotos img:nth-child(3){left:auto;right:0;top:17%;rotate:8deg}
+}
+
+/* pasta aberta: tela própria, por cima do site */
+.pasta-aberta{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow-y:auto;overscroll-behavior:contain;color:#fff;background:#000}
+.pasta-aberta::backdrop{background:#000}
+.barra{position:sticky;top:0;z-index:3;background:#000;border-bottom:2px solid #fff}
+.barra-in{display:flex;align-items:center;gap:16px;min-height:66px}
+.barra .logo{margin-left:auto;font-size:1.8rem;color:#fff;text-shadow:var(--tinta-branca)}
+.voltar{display:inline-flex;align-items:center;gap:6px;padding:.6em 1.15em .6em .8em;border:2px solid #fff;border-radius:999px;background:none;color:#fff;font:700 1rem/1 var(--texto);cursor:pointer}
+.voltar:hover{background:#fff;color:#000}
+.voltar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.pasta-corpo{padding:clamp(36px,5vw,64px) 0 clamp(56px,7vw,96px)}
+.pasta-corpo h2{color:#fff}
+.cab{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.conta{margin:0;font-weight:600;color:rgba(255,255,255,.78)}
+.pasta-corpo .intro{max-width:62ch;font-size:1.12rem;margin:1em 0 clamp(28px,4vw,44px);color:rgba(255,255,255,.9)}
+.pasta-fim{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;margin-top:clamp(40px,5vw,56px);padding-top:28px;border-top:2px solid #fff}
+.pasta-fim p{margin:0;font-size:1.15rem;max-width:40ch}
+.grade-caixa{container-type:inline-size}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:calc((100cqw - 24px) / 4 * .75);grid-auto-flow:dense;gap:8px}
+.grade a{position:relative;display:block;overflow:hidden;background:#1a1a1a}
+.grade a.grande{grid-column:span 2;grid-row:span 2}
+.grade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fluxo{--h:300px;display:flex;flex-wrap:wrap;gap:8px}
+.fluxo a{flex:var(--ar) 1 calc(var(--ar) * var(--h));display:block;background:#1a1a1a}
+.fluxo img{width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover}
+.fluxo::after{content:"";flex:999 1 0}
+.fileiras{display:flex;flex-direction:column;gap:8px}
+.fila{display:flex;gap:8px}
+.fila a{flex:var(--ar) 1 0;min-width:0;display:block;background:#1a1a1a}
+.fila img{width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover}
+.grade a,.fluxo a,.fila a{cursor:zoom-in}
+.grade a:focus-visible,.fluxo a:focus-visible,.fila a:focus-visible{outline-offset:-3px;position:relative;z-index:1}
+
+/* sobre */
+.sobre{position:relative;padding:var(--espaco) 0}
+.sobre-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
+.sobre figure{margin:0;position:sticky;top:100px}
+.sobre figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;box-shadow:-14px 14px 0 #000}
+.sobre figcaption{font-size:.9rem;margin-top:22px;color:#333}
+.sobre h2{margin-bottom:.45em}
+.bio p{font-size:1.12rem;line-height:1.7;max-width:62ch}
+.bio p:first-child{font-size:1.3rem;line-height:1.55}
+
+/* serviços */
+.servicos{background:#000;color:#fff;padding:var(--espaco) 0}
+.servicos h2{margin-bottom:.6em}
+.servicos-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,104px)}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{position:relative;padding:16px 0 16px 34px;border-top:1px solid rgba(255,255,255,.3);font-size:1.1rem;line-height:1.45}
+.lista li:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
+.lista li::before{content:"";position:absolute;left:4px;top:16px;width:9px;height:24px;background:#fff;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.passos{list-style:none;counter-reset:passo;margin:0 0 36px;padding:0}
+.passos li{counter-increment:passo;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:baseline;padding:10px 0 18px;font-size:1.1rem;line-height:1.5}
+.passos li::before{content:counter(passo);font:400 2.9rem/1 var(--pixo);text-shadow:var(--tinta-branca)}
+.servicos h3{margin-top:.1em}
+
+/* contato */
+.contato{position:relative;background:#fff;color:#000;padding:var(--espaco) 0}
+.contato-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end}
+.contato h2{font-size:clamp(3rem,6.6vw,5.6rem)}
+.contato p{font-size:1.2rem;max-width:34ch;margin-bottom:1.4em}
+.contato .acoes .btn{font-size:1.05rem}
+
+.rodape{background:#000;color:rgba(255,255,255,.85);padding:28px 0;font-size:.95rem}
+.rodape p{margin:0}
+
+.zap{display:none}
+
+/* escorridos de tinta parados na borda das seções */
+.escorre{position:absolute;left:0;right:0;top:0;height:0;pointer-events:none;color:#000}
+.escorre i{--w:var(--w0);--h:var(--h0);position:absolute;left:var(--x);top:-1px;width:var(--w);height:var(--h);background:currentColor;border-radius:0 0 999px 999px}
+.escorre i::before{--s:calc(var(--w) * .55);content:"";position:absolute;left:calc(var(--s) * -1);right:calc(var(--s) * -1);top:0;height:var(--s);background:radial-gradient(circle var(--s) at 0 100%,transparent 97%,currentColor) left/var(--s) 100% no-repeat,radial-gradient(circle var(--s) at 100% 100%,transparent 97%,currentColor) right/var(--s) 100% no-repeat}
+.escorre i::after{content:"";position:absolute;left:50%;bottom:calc(var(--w) * -.3);width:calc(var(--w) * 1.32);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:currentColor}
+
+/* foto ampliada */
+#lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000;color:#fff;overflow:hidden}
+#lb::backdrop{background:#000}
+.lb-palco{position:absolute;inset:0;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:64px 88px 24px;gap:18px;touch-action:pan-y}
+.lb-foto{display:flex;align-items:center;justify-content:center;min-height:0}
+.lb-foto img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.lb-pe{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;max-width:1100px;width:100%;margin:0 auto}
+.lb-pe p{margin:0;line-height:1.4}
+.lb-n{color:rgba(255,255,255,.7);margin-left:.6em;white-space:nowrap}
+.lb-pe .btn{padding:.75em 1.2em}
+.lb-b{position:absolute;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:#000;color:#fff;cursor:pointer}
+.lb-b:hover{background:#fff;color:#000}
+.lb-b svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lb-x{top:10px;right:12px}
+.lb-ant{left:18px;top:calc(50% - 60px)}
+.lb-prox{right:18px;top:calc(50% - 60px)}
+
+@media (max-width:860px){
+  html{scroll-padding-top:16px}
+  .topo{position:relative}
+  .topo .btn{display:none}
+  .heroi-pe{grid-template-columns:1fr}
+  .pastas{grid-template-columns:1fr;gap:56px}
+  .grade{grid-template-columns:repeat(2,1fr);grid-auto-rows:calc((100cqw - 8px) / 2 * .75);gap:6px}
+  .fluxo{--h:200px;gap:6px}
+  .sobre-in,.servicos-in,.contato-in{grid-template-columns:1fr}
+  .sobre figure{position:static;max-width:440px}
+  .zap{display:grid;place-items:center;position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#000;color:#fff;border:2px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+  .zap .ico{width:30px;height:30px}
+  .barra-in{min-height:58px}
+  .barra .logo{font-size:1.5rem}
+  .rodape{padding-bottom:96px}
+  .lb-palco{padding:60px 12px 16px}
+  .lb-ant,.lb-prox{top:auto;bottom:14px;width:46px;height:46px}
+  .lb-ant{left:12px}.lb-prox{right:12px}
+  .lb-pe{flex-direction:column;align-items:stretch;text-align:center;padding:0 54px}
+  .escorre i{--w:calc(var(--w0) * .75);--h:calc(var(--h0) * .7)}
+}
+@media (max-width:640px){
+  .nome{white-space:normal;font-size:calc((100vw - 2 * var(--borda)) / 3.36);line-height:1}
+  .nome span{display:block}
+}
+@media (max-width:560px){
+  .topo-in{flex-wrap:wrap;row-gap:0;padding-top:12px;padding-bottom:8px}
+  .topo nav{width:100%;margin-left:0;justify-content:space-between;flex-wrap:wrap;column-gap:10px}
+  .fluxo{--h:140px}
+  .fila{flex-direction:column;gap:6px}
+  .fila a{flex:none}
+  .fileiras{gap:6px}
+  .escorre i:nth-child(3n+2){display:none}
+  .acoes .btn{width:100%}
+  .lb-pe{padding:0 50px}
+}
+@media (max-width:380px){
+  .topo nav a{font-size:.86rem}
+}
+
+/* trajetória */
+.sobre h3{margin:1.5em 0 .5em}
+.linha{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #000}
+.linha li{position:relative;padding:22px 20px 0 0}
+.linha li::before{content:"";position:absolute;left:0;top:-9px;width:2px;height:16px;background:#000}
+.linha b{display:block;font:400 clamp(2.3rem,3.6vw,3rem)/1 var(--pixo);font-kerning:none;text-transform:uppercase;text-shadow:var(--tinta);margin-bottom:10px}
+.linha span{display:block;font-size:1rem;line-height:1.5}
+
+/* serviços com WhatsApp próprio */
+.lista a{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;color:inherit;text-decoration:none}
+.lista a .ico{flex:none;width:22px;height:22px;margin-top:1px;opacity:.6}
+.lista a:hover span{text-decoration:underline;text-underline-offset:4px}
+.lista a:hover .ico{opacity:1}
+.servicos-in .btn{margin-top:4px}
+
+/* pedido de orçamento */
+.pedido{position:relative;background:#fff;color:#000;padding:var(--espaco) 0}
+.pedido-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,104px);align-items:start}
+.pedido h2{margin-bottom:.4em}
+.pedido-texto>p{font-size:1.15rem;max-width:36ch;margin:0}
+.pedido h3{font-size:clamp(1.7rem,2.6vw,2.1rem);margin:1.7em 0 .45em}
+.dicas{list-style:none;margin:0;padding:0}
+.dicas li{position:relative;padding:11px 0 11px 26px;border-top:1px solid rgba(0,0,0,.25);line-height:1.45}
+.dicas li:last-child{border-bottom:1px solid rgba(0,0,0,.25)}
+.dicas li::before{content:"";position:absolute;left:3px;top:14px;width:7px;height:18px;background:#000;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.form{border:2px solid #000;border-radius:6px;padding:clamp(22px,3.4vw,40px);background:#fff;box-shadow:-14px 14px 0 #000}
+.form fieldset{border:0;margin:0 0 26px;padding:0;min-width:0}
+.form legend,.rot{display:block;font-weight:700;font-size:1.02rem;line-height:1.3;margin:0 0 10px;padding:0}
+.opcional{font-weight:400;color:#444}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;display:inline-block}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chip span{display:inline-block;padding:.55em 1.05em;border:2px solid #000;border-radius:999px;font-weight:600;font-size:.97rem;line-height:1.2;background:#fff}
+.chip:hover span{background:#e9e9e9}
+.chip input:checked+span{background:#000;color:#fff}
+.chip input:focus-visible+span{outline:3px solid #000;outline-offset:3px}
+.form fieldset[aria-invalid="true"] .chip span{border-style:dashed}
+.campo{display:block;margin:0 0 22px}
+.campo input,.campo textarea{display:block;width:100%;margin-top:8px;padding:.8em .9em;border:2px solid #000;border-radius:6px;font:inherit;font-size:1rem;line-height:1.4;background:#fff;color:#000}
+.campo textarea{min-height:112px;resize:vertical}
+.campo input::placeholder,.campo textarea::placeholder{color:#6b6b6b}
+.duplo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px}
+.duplo .rot{grid-column:1/-1}
+.duplo .campo{margin:0}
+.duplo .campo input{margin-top:0}
+.pedido-erro{margin:14px 0 0;padding:10px 14px;border-left:5px solid #000;background:#f0f0f0;font-weight:700}
+.form .btn{width:100%;font-size:1.05rem}
+.nota{font-size:.92rem;line-height:1.5;color:#333;margin:14px 0 0}
+
+/* perguntas frequentes */
+.duvidas{background:#000;color:#fff;padding:var(--espaco) 0}
+.duvidas-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,104px);align-items:start}
+.duvidas-in>div>p{font-size:1.1rem;max-width:32ch;margin:.9em 0 0;color:rgba(255,255,255,.85)}
+.duvidas details{border-top:1px solid rgba(255,255,255,.3)}
+.duvidas details:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
+.duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:20px 0;font-weight:700;font-size:1.15rem;line-height:1.35}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary::after{content:"";flex:none;width:16px;height:16px;margin-top:4px;background:linear-gradient(#fff,#fff) center/100% 2px no-repeat,linear-gradient(#fff,#fff) center/2px 100% no-repeat}
+.duvidas details[open] summary::after{background:linear-gradient(#fff,#fff) center/100% 2px no-repeat}
+.duvidas summary:hover{text-decoration:underline;text-underline-offset:4px}
+.duvidas details p{margin:0 0 22px;max-width:60ch;color:rgba(255,255,255,.88)}
+.duvidas details a{color:#fff}
+
+/* rodapé */
+.rodape .caixa{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px}
+.rodape a{color:#fff}
+.credito{flex-basis:100%;margin-top:6px!important;padding-top:14px;border-top:1px solid rgba(255,255,255,.25);font-size:.88rem;line-height:1.5;color:rgba(255,255,255,.7)}
+
+@media (max-width:860px){
+  .pedido-in,.duvidas-in{grid-template-columns:1fr}
+  .form{box-shadow:-10px 10px 0 #000;margin-left:10px}
+}
+@media (max-width:640px){
+  .linha{grid-template-columns:1fr;border-top:0;border-left:2px solid #000;margin-left:6px}
+  .linha li{padding:4px 0 22px 22px}
+  .linha li::before{left:-9px;top:14px;width:16px;height:2px}
+}
+@media (max-width:380px){
+  .duplo{grid-template-columns:1fr}
+}
+
+.carga{display:none}
+html.carregando{overflow:hidden}
+html.carregando .carga{display:flex;position:fixed;inset:0;z-index:9999;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;background:#000;color:#fff;text-align:center;cursor:pointer}
+.carga p{margin:0}
+.carga-nome{font-family:var(--pixo);font-kerning:none;text-transform:uppercase;font-size:clamp(2.2rem,13vw,6.4rem);line-height:.92;text-shadow:var(--tinta-branca)}
+.carga-frase{font-family:var(--pixo);font-kerning:none;text-transform:uppercase;font-size:clamp(1.35rem,4.4vw,2.1rem);line-height:1.1;min-height:2.3em;display:flex;align-items:flex-start;justify-content:center}
+.carga-barra{width:min(340px,72vw);height:8px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden}
+.carga-barra i{display:block;width:0;height:100%;border-radius:4px;background:#fff;animation:carga-encher 2.6s linear forwards}
+@keyframes carga-encher{to{width:100%}}
+html.carga-indo .carga{opacity:0;transition:opacity .35s ease}
+@media (prefers-reduced-motion:reduce){
+  .carga-barra i{animation:none;width:100%}
+  html.carga-indo .carga{transition:none}
+}
+
+.topo-ig{display:grid;place-items:center;flex:none;width:42px;height:42px;border:2px solid #000;border-radius:50%;color:#000}
+.topo-ig .ico{width:20px;height:20px}
+.topo-ig:hover{background:#000;color:#fff}
+.pasta-acoes{display:flex;flex-wrap:wrap;gap:12px}
+.btn-linha-branca{border-color:#fff;color:#fff;background:transparent}
+.btn-linha-branca:hover{background:#fff;color:#000}
+@media (max-width:560px){
+  .topo-in{flex-wrap:wrap}
+  .topo-ig{order:1;margin-left:auto;width:38px;height:38px}
+  .topo nav{order:2}
+  .pasta-acoes{width:100%}
+  .pasta-acoes .btn{flex:1 1 100%}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Vandré Oliveira","url":"https://domgraffitisp.com.br/","alternateName":["Dom Graffiti","Dom Graffiti SP"],"jobTitle":"Artista urbano","telephone":"+55 11 94469-0096","sameAs":["https://www.instagram.com/dom_graffitisp/"],"address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"knowsAbout":["Graffiti","Muralismo","Arte urbana"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto custa um graffiti?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do tamanho, da altura, do estado da parede e de quantos detalhes o desenho tem. Mande a foto e a medida pelo WhatsApp que o Dom passa o orçamento."}}, {"@type": "Question", "name": "Como eu peço um orçamento?", "acceptedAnswer": {"@type": "Answer", "text": "Monte o pedido aqui no site ou chame direto no WhatsApp (11) 94469-0096. Mande fotos do lugar e a medida aproximada."}}, {"@type": "Question", "name": "Posso escolher o desenho e as cores?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. O estilo, letras, elementos, os dois ou um estilo personalizado do seu gosto, e as cores são combinados com o Dom antes da pintura."}}, {"@type": "Question", "name": "O Dom pinta porta de aço de loja?", "acceptedAnswer": {"@type": "Answer", "text": "Pinta. Com a porta pintada, a loja continua chamando atenção mesmo fechada. Tem exemplos na pasta Letras."}}, {"@type": "Question", "name": "Faz trabalho comercial personalizado?", "acceptedAnswer": {"@type": "Answer", "text": "Faz. O Dom cria a arte para o seu negócio, com o nome e a cara da sua marca, na fachada, na porta de aço, no interior ou numa chapa."}}, {"@type": "Question", "name": "Faz interiores, veículos, chapas e telas?", "acceptedAnswer": {"@type": "Answer", "text": "Faz. Salas, lojas, restaurantes, estúdios e quartos; ônibus, vans e carros; chapas para pendurar, levar e instalar onde quiser; e telas, esculturas e instalações para casa, coleção e exposição."}}, {"@type": "Question", "name": "Trabalha com galerias, instituições e comunidades?", "acceptedAnswer": {"@type": "Answer", "text": "Trabalha. O Dom leva a arte das galerias e instituições culturais às periferias e comunidades. Para projetos culturais, chame no WhatsApp ou no Instagram."}}]}
+</script>
+<script>document.documentElement.classList.add('carregando');setTimeout(function(){document.documentElement.classList.remove('carregando')},6000)</script>
+</head>
+<body>
+<div class="carga" aria-hidden="true">
+  <p class="carga-nome">Dom Graffiti SP</p>
+  <p class="carga-frase" id="carga-frase">Agitando a lata...</p>
+  <div class="carga-barra"><i></i></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.6" cy="6.4" r="1.4"/></symbol>
+</svg>
+<a class="pulo" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="caixa topo-in">
+    <a class="logo" href="#inicio">Dom Graffiti SP</a>
+    <nav aria-label="Seções">
+      <a href="#letras">Letras</a>
+      <a href="#elementos">Elementos</a>
+      <a href="#murais">Murais</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="topo-ig" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener" aria-label="Instagram @dom_graffitisp" title="Instagram @dom_graffitisp"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a>
+    <a class="btn btn-preto" href="#orcamento"><span>Orçamento</span></a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="heroi" id="inicio">
+    <div class="caixa">
+      <h1 class="nome"><span>Dom</span> <span>Graffiti</span> <span>SP</span></h1>
+      <p class="frase">a arte da pichação</p>
+      <div class="heroi-pe">
+        <p class="lede">Vandré Oliveira, artista urbano da Zona Leste de São Paulo. Pinta muros, fachadas, portas de aço, chapas e interiores, e faz trabalho comercial personalizado. Na rua desde 1995.</p>
+        <div class="acoes">
+          <a class="btn btn-preto" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-contorno" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>@dom_graffitisp no Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio escuro" aria-labelledby="t-portfolio">
+    <div class="caixa">
+      <h2 id="t-portfolio">Portfólio</h2>
+      <p class="intro">O trabalho do Dom está separado em três pastas: as letras, raiz do graffiti dele; os elementos, as criaturas e formas orgânicas que tomam fachadas, interiores e até o entulho; e os murais, as paredes inteiras, pintadas de cima a baixo. Abra uma pasta para ver as fotos.</p>
+      <div class="pastas">
+        <button class="pasta pasta-letras" type="button" data-pasta="letras" aria-haspopup="dialog">
+          <span class="pasta-costas" aria-hidden="true"></span>
+          <span class="pasta-fotos" aria-hidden="true">
+            <img src="img/letras/letras-24-t.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+            <img src="img/letras/letras-35-t.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+            <img src="img/letras/letras-37-t.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          </span>
+          <span class="pasta-frente">
+            <strong>Letras</strong>
+            <span>Peças de letra em muro, viaduto, porta de aço e prédio.</span>
+            <span class="abrir">Abrir a pasta com 43 fotos</span>
+          </span>
+        </button>
+        <button class="pasta pasta-elementos" type="button" data-pasta="elementos" aria-haspopup="dialog">
+          <span class="pasta-costas" aria-hidden="true"></span>
+          <span class="pasta-fotos" aria-hidden="true">
+            <img style="--n:0" src="img/elementos/elementos-25-t.jpg" alt="" width="988" height="640" loading="lazy" decoding="async">
+            <img style="--n:1" src="img/elementos/elementos-26-t.jpg" alt="" width="857" height="640" loading="lazy" decoding="async">
+            <img style="--n:2" src="img/elementos/elementos-20-t.jpg" alt="" width="820" height="640" loading="lazy" decoding="async">
+          </span>
+          <span class="pasta-frente">
+            <strong>Elementos</strong>
+            <span>Criaturas, tentáculos e bolhas em fachadas, interiores e na rua.</span>
+            <span class="abrir">Abrir a pasta com 28 fotos</span>
+          </span>
+        </button>
+        <button class="pasta pasta-murais" type="button" data-pasta="murais" aria-haspopup="dialog">
+          <span class="pasta-costas" aria-hidden="true"></span>
+          <span class="pasta-fotos" aria-hidden="true">
+            <img style="--n:0" src="img/elementos/elementos-26-t.jpg" alt="" width="857" height="640" loading="lazy" decoding="async">
+            <img style="--n:2" src="img/elementos/elementos-30-t.jpg" alt="" width="842" height="640" loading="lazy" decoding="async">
+            <img style="--n:4" src="img/elementos/elementos-24-t.jpg" alt="" width="806" height="640" loading="lazy" decoding="async">
+            <img style="--n:1" src="img/letras/letras-42-t.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+            <img style="--n:3" src="img/elementos/elementos-06-t.jpg" alt="" width="1091" height="640" loading="lazy" decoding="async">
+          </span>
+          <span class="pasta-frente">
+            <strong>Murais</strong>
+            <span>Fachadas, prédios, viaduto e muros inteiros, pintados de cima a baixo.</span>
+            <span class="abrir">Abrir a pasta com 17 fotos</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="escorre" aria-hidden="true"><i style="--x:4%;--w0:14px;--h0:30px;--d:0.1s"></i><i style="--x:7.2%;--w0:10px;--h0:58px;--d:0.25s"></i><i style="--x:19%;--w0:20px;--h0:40px;--d:0.05s"></i><i style="--x:34%;--w0:12px;--h0:18px;--d:0.4s"></i><i style="--x:47%;--w0:16px;--h0:64px;--d:0.15s"></i><i style="--x:51%;--w0:9px;--h0:26px;--d:0.5s"></i><i style="--x:66%;--w0:18px;--h0:36px;--d:0.3s"></i><i style="--x:80%;--w0:11px;--h0:54px;--d:0.2s"></i><i style="--x:93%;--w0:15px;--h0:24px;--d:0.45s"></i></div>
+    <div class="caixa sobre-in">
+      <figure>
+        <img src="img/site/retrato.jpg" alt="Vandré Oliveira em frente a uma porta de aço que pintou" width="750" height="1000" loading="lazy" decoding="async">
+        <figcaption>Vandré na frente de uma porta de aço que pintou.</figcaption>
+      </figure>
+      <div>
+        <h2 id="t-sobre">Vandré Oliveira, o Dom</h2>
+        <div class="bio">
+          <p>Vandré Oliveira, conhecido artisticamente como Dom Graffiti, é artista urbano da Zona Leste de São Paulo, com trajetória iniciada em 1995, através da pixação, e no graffiti de rua a partir de 1996.</p>
+          <p>Nascido e criado na periferia paulistana, encontrou na cultura urbana, no hip-hop e na arte de rua suas principais formas de expressão. Sua produção artística carrega a identidade das ruas, explorando letras, formas, cores, texturas e movimentos.</p>
+          <p>Ao longo de sua trajetória, desenvolveu uma linguagem visual própria, transitando entre o graffiti, a pintura mural, as telas, esculturas e instalações artísticas. Seu trabalho atual investiga composições orgânicas, abstratas, experimentais e surrealistas, buscando integrar a arte à arquitetura e aos espaços urbanos.</p>
+          <p>Com forte ligação com suas origens e com a cultura de rua, Dom Graffiti acredita na arte como ferramenta de transformação, identidade e expressão coletiva, levando sua pesquisa artística para diferentes espaços, das galerias e instituições culturais às periferias e comunidades.</p>
+        </div>
+        <h3>Trajetória</h3>
+        <ol class="linha">
+          <li><b>1995</b><span>Começa na pixação, na Zona Leste de São Paulo.</span></li>
+          <li><b>1996</b><span>Leva o graffiti para a rua.</span></li>
+          <li><b>Hoje</b><span>Graffiti, pintura mural, telas, esculturas e instalações, das galerias às periferias.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="servicos escuro" aria-labelledby="t-servicos">
+    <div class="caixa servicos-in">
+      <div>
+        <h2 id="t-servicos">O que o Dom pinta</h2>
+        <p class="so-leitor">Toque num serviço para pedir orçamento dele no WhatsApp.</p>
+        <ul class="lista">
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20muro%20ou%20fachada." target="_blank" rel="noopener"><span>Muros e fachadas de casas, comércios, empresas e prédios</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20trabalho%20no%20alto%2C%20em%20rapel%20ou%20cadeirinha." target="_blank" rel="noopener"><span>Trabalho no alto: fachadas e prédios pintados em rapel e cadeirinha</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20trabalho%20comercial%20personalizado." target="_blank" rel="noopener"><span>Trabalho comercial personalizado: a arte criada para o seu negócio, com o nome e a cara da sua marca</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20uma%20porta%20de%20a%C3%A7o." target="_blank" rel="noopener"><span>Portas de aço: a loja fechada continua chamando atenção</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20uma%20chapa." target="_blank" rel="noopener"><span>Chapas: a arte pintada em chapa, para pendurar, levar e instalar onde quiser</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20interior." target="_blank" rel="noopener"><span>Interiores: salas, lojas, restaurantes, estúdios e quartos</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20ve%C3%ADculo." target="_blank" rel="noopener"><span>Veículos: ônibus, vans e carros</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20uma%20tela%2C%20escultura%20ou%20instala%C3%A7%C3%A3o." target="_blank" rel="noopener"><span>Telas, esculturas e instalações para casa, coleção e exposição</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+          <li><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom%21%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20para%20um%20projeto%20cultural." target="_blank" rel="noopener"><span>Projetos culturais com galerias, instituições e comunidades</span><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="so-leitor">, pedir orçamento no WhatsApp</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Como encomendar</h3>
+        <ol class="passos">
+          <li>Mande uma foto do lugar e a medida aproximada da parede pelo WhatsApp.</li>
+          <li>Combine o estilo com o Dom: letras, elementos, os dois ou um estilo personalizado do seu gosto, e as cores.</li>
+          <li>Receba o orçamento e marque a data da pintura.</li>
+        </ol>
+        <a class="btn btn-branco" href="#orcamento">Montar o pedido de orçamento</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="pedido" id="orcamento" aria-labelledby="t-pedido">
+    <div class="escorre" aria-hidden="true"><i style="--x:5%;--w0:16px;--h0:44px"></i><i style="--x:12%;--w0:10px;--h0:22px"></i><i style="--x:26%;--w0:13px;--h0:60px"></i><i style="--x:39%;--w0:19px;--h0:30px"></i><i style="--x:53%;--w0:11px;--h0:48px"></i><i style="--x:70%;--w0:15px;--h0:20px"></i><i style="--x:74%;--w0:9px;--h0:56px"></i><i style="--x:88%;--w0:18px;--h0:34px"></i></div>
+    <div class="caixa pedido-in">
+      <div class="pedido-texto">
+        <h2 id="t-pedido">Monte seu pedido</h2>
+        <p>Responda o que souber. O pedido sai pronto no WhatsApp do Dom, e você só confere e envia.</p>
+        <h3>Como fotografar a parede</h3>
+        <ul class="dicas">
+          <li>Uma foto de frente e de longe, mostrando a parede inteira.</li>
+          <li>Uma foto de perto, mostrando o reboco e a pintura que já tem.</li>
+          <li>A medida aproximada: largura e altura, em metros.</li>
+          <li>Se a parede é alta, conte como se chega lá em cima.</li>
+        </ul>
+        <h3>O que muda o preço</h3>
+        <ul class="dicas">
+          <li>O tamanho da parede.</li>
+          <li>A altura e o acesso: escada, andaime, rapel ou cadeirinha.</li>
+          <li>O estado da parede: lisa, áspera ou precisando de fundo.</li>
+          <li>Quantos detalhes, cores e letras o desenho tem.</li>
+          <li>A distância até o lugar.</li>
+        </ul>
+      </div>
+      <form class="form" id="form-pedido" novalidate>
+        <fieldset class="grupo-tipo">
+          <legend>O que você quer pintar?</legend>
+          <div class="chips"><label class="chip"><input type="radio" name="tipo" value="Muro" required><span>Muro</span></label><label class="chip"><input type="radio" name="tipo" value="Fachada" required><span>Fachada</span></label><label class="chip"><input type="radio" name="tipo" value="Porta de aço" required><span>Porta de aço</span></label><label class="chip"><input type="radio" name="tipo" value="Chapa" required><span>Chapa</span></label><label class="chip"><input type="radio" name="tipo" value="Interior" required><span>Interior</span></label><label class="chip"><input type="radio" name="tipo" value="Veículo" required><span>Veículo</span></label><label class="chip"><input type="radio" name="tipo" value="Tela" required><span>Tela</span></label><label class="chip"><input type="radio" name="tipo" value="Outro" required><span>Outro</span></label></div>
+          <p class="pedido-erro" id="pedido-erro" role="alert" hidden>Escolha uma opção para montar o pedido.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Qual estilo? <span class="opcional">(se já souber)</span></legend>
+          <div class="chips"><label class="chip"><input type="radio" name="estilo" value="Letras"><span>Letras</span></label><label class="chip"><input type="radio" name="estilo" value="Elementos"><span>Elementos</span></label><label class="chip"><input type="radio" name="estilo" value="Letras e elementos"><span>Letras e elementos</span></label><label class="chip"><input type="radio" name="estilo" value="Personalizado, do meu gosto"><span>Personalizado, do meu gosto</span></label><label class="chip"><input type="radio" name="estilo" value="Trabalho comercial"><span>Trabalho comercial</span></label><label class="chip"><input type="radio" name="estilo" value="Ainda não sei"><span>Ainda não sei</span></label></div>
+        </fieldset>
+        <fieldset class="duplo">
+          <legend class="rot">Tamanho aproximado, em metros <span class="opcional">(se souber)</span></legend>
+          <label class="campo"><span class="so-leitor">Largura em metros</span><input name="largura" inputmode="decimal" autocomplete="off" placeholder="Largura, ex.: 4"></label>
+          <label class="campo"><span class="so-leitor">Altura em metros</span><input name="altura" inputmode="decimal" autocomplete="off" placeholder="Altura, ex.: 2,5"></label>
+        </fieldset>
+        <fieldset>
+          <legend>É trabalho no alto?</legend>
+          <div class="chips"><label class="chip"><input type="radio" name="alto" value="Não"><span>Não</span></label><label class="chip"><input type="radio" name="alto" value="Sim, com escada"><span>Sim, com escada</span></label><label class="chip"><input type="radio" name="alto" value="Sim, em rapel ou cadeirinha"><span>Sim, em rapel ou cadeirinha</span></label><label class="chip"><input type="radio" name="alto" value="Não sei"><span>Não sei</span></label></div>
+        </fieldset>
+        <label class="campo"><span class="rot">Bairro ou cidade</span><input name="onde" autocomplete="address-level2" placeholder="Ex.: Itaquera, São Paulo"></label>
+        <fieldset>
+          <legend>Para quando?</legend>
+          <div class="chips"><label class="chip"><input type="radio" name="quando" value="Sem pressa"><span>Sem pressa</span></label><label class="chip"><input type="radio" name="quando" value="Este mês"><span>Este mês</span></label><label class="chip"><input type="radio" name="quando" value="Tenho uma data"><span>Tenho uma data</span></label></div>
+        </fieldset>
+        <label class="campo"><span class="rot">Seu nome</span><input name="nome" autocomplete="name"></label>
+        <label class="campo"><span class="rot">Conte mais <span class="opcional">(opcional)</span></span><textarea name="detalhes" placeholder="Ex.: quero o nome da loja na porta, com cores fortes."></textarea></label>
+        <a class="btn btn-preto" id="pedido-enviar" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Enviar o pedido pelo WhatsApp</a>
+        <p class="nota">O site não guarda nada. O pedido abre no seu WhatsApp e só chega ao Dom quando você enviar. Depois mande as fotos na mesma conversa.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="duvidas escuro" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="caixa duvidas-in">
+      <div>
+        <h2 id="t-duvidas">Perguntas frequentes</h2>
+        <p>Não achou sua resposta? Pergunte direto ao Dom no WhatsApp.</p>
+      </div>
+      <div>
+          <details><summary>Quanto custa um graffiti?</summary><p>Depende do tamanho, da altura, do estado da parede e de quantos detalhes o desenho tem. Mande a foto e a medida pelo WhatsApp que o Dom passa o orçamento.</p></details>
+          <details><summary>Como eu peço um orçamento?</summary><p>Monte o pedido aqui no site ou chame direto no WhatsApp <a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener">(11) 94469-0096</a>. Mande fotos do lugar e a medida aproximada.</p></details>
+          <details><summary>Posso escolher o desenho e as cores?</summary><p>Pode. O estilo, letras, elementos, os dois ou um estilo personalizado do seu gosto, e as cores são combinados com o Dom antes da pintura.</p></details>
+          <details><summary>O Dom pinta porta de aço de loja?</summary><p>Pinta. Com a porta pintada, a loja continua chamando atenção mesmo fechada. Tem exemplos na pasta Letras.</p></details>
+          <details><summary>Faz trabalho comercial personalizado?</summary><p>Faz. O Dom cria a arte para o seu negócio, com o nome e a cara da sua marca, na fachada, na porta de aço, no interior ou numa chapa.</p></details>
+          <details><summary>Faz interiores, veículos, chapas e telas?</summary><p>Faz. Salas, lojas, restaurantes, estúdios e quartos; ônibus, vans e carros; chapas para pendurar, levar e instalar onde quiser; e telas, esculturas e instalações para casa, coleção e exposição.</p></details>
+          <details><summary>Trabalha com galerias, instituições e comunidades?</summary><p>Trabalha. O Dom leva a arte das galerias e instituições culturais às periferias e comunidades. Para projetos culturais, chame no WhatsApp ou no <a href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener">Instagram</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" aria-labelledby="t-contato">
+    <div class="escorre" aria-hidden="true"><i style="--x:3%;--w0:12px;--h0:22px;--d:0.3s"></i><i style="--x:15%;--w0:18px;--h0:52px;--d:0.1s"></i><i style="--x:29%;--w0:10px;--h0:30px;--d:0.35s"></i><i style="--x:44%;--w0:14px;--h0:16px;--d:0.05s"></i><i style="--x:58%;--w0:20px;--h0:46px;--d:0.2s"></i><i style="--x:62%;--w0:9px;--h0:62px;--d:0.45s"></i><i style="--x:76%;--w0:13px;--h0:28px;--d:0.15s"></i><i style="--x:90%;--w0:17px;--h0:50px;--d:0.3s"></i></div>
+    <div class="caixa contato-in">
+      <h2 id="t-contato">Tem uma parede esperando?</h2>
+      <div>
+        <p>Manda a foto do espaço pelo WhatsApp e conversa direto com o Dom.</p>
+        <div class="acoes">
+          <a class="btn btn-preto" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>(11) 94469-0096</a>
+          <a class="btn btn-contorno" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>@dom_graffitisp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="caixa"><p>Vandré Oliveira, Dom Graffiti SP. Zona Leste de São Paulo.</p><p><a href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener">WhatsApp (11) 94469-0096</a>&ensp; <a href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener">Instagram @dom_graffitisp</a></p><p class="credito">Site feito por Heitor. Quer um site para sua loja ou empresa? <a href="https://wa.me/5511945058269?text=Ol%C3%A1%2C%20Heitor%21%20Vi%20o%20site%20do%20Dom%20Graffiti%20SP.%20Voc%C3%AA%20faz%20site%20para%20loja%20ou%20empresa%3F%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Peça um orçamento no WhatsApp (11) 94505-8269</a></p></div>
+</footer>
+
+<a class="zap" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener" aria-label="Conversar com o Dom no WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<dialog class="pasta-aberta" id="letras" aria-labelledby="t-letras">
+  <div class="barra"><div class="caixa barra-in"><button class="voltar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Voltar</button><span class="logo">Dom Graffiti SP</span></div></div>
+  <div class="pasta-corpo">
+    <div class="caixa">
+      <div class="cab">
+        <h2 id="t-letras">Letras</h2>
+        <p class="conta">43 fotos</p>
+      </div>
+      <p class="intro">O graffiti de letra é a raiz do trabalho do Dom: estilo, cor e movimento, do muro da esquina ao pilar de viaduto.</p>
+      <div class="grade-caixa">
+        <div class="grade">
+          <a class="grande" href="img/letras/letras-01.jpg" data-lb="letras"><img src="img/letras/letras-01-t.jpg" alt="Letras em vermelho, laranja e amarelo sobre muro preto" width="1200" height="900" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-02.jpg" data-lb="letras"><img src="img/letras/letras-02-t.jpg" alt="Letras em azul, amarelo e vermelho, 2026" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-03.jpg" data-lb="letras"><img src="img/letras/letras-03-t.jpg" alt="Porta de aço pintada, com as letras escapando para a parede" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-15.jpg" data-lb="letras"><img src="img/letras/letras-15-t.jpg" alt="Letras laranja, amarelas e vermelhas terminando num olho, em muro de rua" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-24.jpg" data-lb="letras"><img src="img/letras/letras-24-t.jpg" alt="DOM em laranja, amarelo e verde-água" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-04.jpg" data-lb="letras"><img src="img/letras/letras-04-t.jpg" alt="Letras em vermelho e verde-limão sobre muro azul, 2025" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-05.jpg" data-lb="letras"><img src="img/letras/letras-05-t.jpg" alt="Letras verdes em parede interna" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-16.jpg" data-lb="letras"><img src="img/letras/letras-16-t.jpg" alt="Letras em vermelho, laranja e amarelo debaixo de um viaduto" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-37.jpg" data-lb="letras"><img src="img/letras/letras-37-t.jpg" alt="DOM rosa com a Ponte Estaiada ao fundo" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-06.jpg" data-lb="letras"><img src="img/letras/letras-06-t.jpg" alt="Letras coloridas sobre muro azul" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-07.jpg" data-lb="letras"><img src="img/letras/letras-07-t.jpg" alt="Letras verdes sobre muro laranja" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-17.jpg" data-lb="letras"><img src="img/letras/letras-17-t.jpg" alt="Letras que viram tentáculos com olhos, no muro de uma escadaria" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-08.jpg" data-lb="letras"><img src="img/letras/letras-08-t.jpg" alt="Letras laranja e turquesa em muro branco" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a class="grande" href="img/letras/letras-10.jpg" data-lb="letras"><img src="img/letras/letras-10-t.jpg" alt="Letras em fogo entre planetas, em muro preto" width="1200" height="900" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-09.jpg" data-lb="letras"><img src="img/letras/letras-09-t.jpg" alt="Letras roxas e turquesa sobre fundo preto, 2026" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-23.jpg" data-lb="letras"><img src="img/letras/letras-23-t.jpg" alt="DOM colorido com a frase “No war!”" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-11.jpg" data-lb="letras"><img src="img/letras/letras-11-t.jpg" alt="Letras em salmão, amarelo e verde sobre muro cinza" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-18.jpg" data-lb="letras"><img src="img/letras/letras-18-t.jpg" alt="Letras e criatura num muro de jardim, dos dois lados da escada" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-29.jpg" data-lb="letras"><img src="img/letras/letras-29-t.jpg" alt="DOM em preto e branco, em letras gigantes" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-12.jpg" data-lb="letras"><img src="img/letras/letras-12-t.jpg" alt="Personagem e letras lado a lado, 2025" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-21.jpg" data-lb="letras"><img src="img/letras/letras-21-t.jpg" alt="DOM em laranja e lilás num muro de cobogó" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-13.jpg" data-lb="letras"><img src="img/letras/letras-13-t.jpg" alt="Letras amarelas e laranja com nuvens azuis" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-43.jpg" data-lb="letras"><img src="img/letras/letras-43-t.jpg" alt="DOM laranja debaixo de um telhado antigo de madeira" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-14.jpg" data-lb="letras"><img src="img/letras/letras-14-t.jpg" alt="Dois painéis de letras num terreno, 2025" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-42.jpg" data-lb="letras"><img src="img/letras/letras-42-t.jpg" alt="Empena de prédio com três peças de letras, lado a lado" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a class="grande" href="img/letras/letras-35.jpg" data-lb="letras"><img src="img/letras/letras-35-t.jpg" alt="Letras em rosa, laranja e verde-limão sobre muro terracota" width="1200" height="900" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-20.jpg" data-lb="letras"><img src="img/letras/letras-20-t.jpg" alt="DOM em branco e preto sobre muro vermelho" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-25.jpg" data-lb="letras"><img src="img/letras/letras-25-t.jpg" alt="DOM vermelho e laranja num muro branco, com o céu azul atrás" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-27.jpg" data-lb="letras"><img src="img/letras/letras-27-t.jpg" alt="DOM em lilás e azul, com nuvens, num muro de blocos" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-38.jpg" data-lb="letras"><img src="img/letras/letras-38-t.jpg" alt="DOM em vermelho e branco com estrela, sobre muro verde" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-33.jpg" data-lb="letras"><img src="img/letras/letras-33-t.jpg" alt="DOM laranja com estrelas, numa parede meio demolida" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-22.jpg" data-lb="letras"><img src="img/letras/letras-22-t.jpg" alt="Letras rosa com coroa, em muro de concreto" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-40.jpg" data-lb="letras"><img src="img/letras/letras-40-t.jpg" alt="Mutirão de graffiti numa comunidade, com outros artistas" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-30.jpg" data-lb="letras"><img src="img/letras/letras-30-t.jpg" alt="Letras em preto e branco num muro ao pé do barranco" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-31.jpg" data-lb="letras"><img src="img/letras/letras-31-t.jpg" alt="Letras em preto e branco sobre muro com musgo" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-32.jpg" data-lb="letras"><img src="img/letras/letras-32-t.jpg" alt="Letras brancas com contorno azul, debaixo do viaduto" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-34.jpg" data-lb="letras"><img src="img/letras/letras-34-t.jpg" alt="Letras brancas com contorno roxo, 2023" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-36.jpg" data-lb="letras"><img src="img/letras/letras-36-t.jpg" alt="Letras em preto e branco com personagem, debaixo do viaduto" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-39.jpg" data-lb="letras"><img src="img/letras/letras-39-t.jpg" alt="Letras em preto e branco com estrelas, num terreno aberto" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-41.jpg" data-lb="letras"><img src="img/letras/letras-41-t.jpg" alt="Letras em preto e branco num muro com palmeiras atrás" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-28.jpg" data-lb="letras"><img src="img/letras/letras-28-t.jpg" alt="DOM em lilás e preto num muro à beira da avenida" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-26.jpg" data-lb="letras"><img src="img/letras/letras-26-t.jpg" alt="Letras em vermelho e laranja ao pé de uma árvore" width="800" height="600" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-19.jpg" data-lb="letras"><img src="img/letras/letras-19-t.jpg" alt="Assinatura em azul num muro de blocos" width="800" height="600" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+        <div class="pasta-fim">
+          <p>Gostou de alguma? Toque na foto e peça uma parecida pelo WhatsApp.</p>
+          <div class="pasta-acoes">
+            <a class="btn btn-branco" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp</a>
+            <a class="btn btn-linha-branca" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Mais no Instagram</a>
+          </div>
+        </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pasta-aberta" id="elementos" aria-labelledby="t-elementos">
+  <div class="barra"><div class="caixa barra-in"><button class="voltar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Voltar</button><span class="logo">Dom Graffiti SP</span></div></div>
+  <div class="pasta-corpo">
+    <div class="caixa">
+      <div class="cab">
+        <h2 id="t-elementos">Elementos</h2>
+        <p class="conta">28 fotos</p>
+      </div>
+      <p class="intro">Formas orgânicas, tentáculos, olhos e bolhas que se espalham por fachadas, interiores, córregos e até pelo entulho.</p>
+      <div class="fluxo">
+          <a href="img/elementos/elementos-26.jpg" data-lb="elementos" style="--ar:1.339"><img src="img/elementos/elementos-26-t.jpg" alt="Loja de esquina pintada do telhado à calçada" width="857" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-23.jpg" data-lb="elementos" style="--ar:1.023"><img src="img/elementos/elementos-23-t.jpg" alt="Fachada de sobrado pintada inteira, até o portão da garagem" width="655" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-01.jpg" data-lb="elementos" style="--ar:1.172"><img src="img/elementos/elementos-01-t.jpg" alt="Esquina pintada dos dois lados" width="750" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-24.jpg" data-lb="elementos" style="--ar:1.259"><img src="img/elementos/elementos-24-t.jpg" alt="Fachada de casa com arco-íris, planetas e criaturas" width="806" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-04.jpg" data-lb="elementos" style="--ar:0.802"><img src="img/elementos/elementos-04-t.jpg" alt="Lateral de sobrado pintada até o telhado" width="513" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-30.jpg" data-lb="elementos" style="--ar:1.316"><img src="img/elementos/elementos-30-t.jpg" alt="Mural na lateral de um prédio, visto da rua" width="842" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-02.jpg" data-lb="elementos" style="--ar:0.839"><img src="img/elementos/elementos-02-t.jpg" alt="Parede interna com galáxia, arco-íris e criaturas" width="537" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-05.jpg" data-lb="elementos" style="--ar:0.866"><img src="img/elementos/elementos-05-t.jpg" alt="Coluna pintada dentro de uma pizzaria" width="554" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-27.jpg" data-lb="elementos" style="--ar:1.663"><img src="img/elementos/elementos-27-t.jpg" alt="Muro de estacionamento com arco-íris e criaturas azuis e verdes" width="1064" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-28.jpg" data-lb="elementos" style="--ar:1.803"><img src="img/elementos/elementos-28-t.jpg" alt="Mural recém-terminado, com as latas de spray ainda no chão" width="1154" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-25.jpg" data-lb="elementos" style="--ar:1.544"><img src="img/elementos/elementos-25-t.jpg" alt="Criatura laranja feito coral, sobre muro listrado" width="988" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-06.jpg" data-lb="elementos" style="--ar:1.705"><img src="img/elementos/elementos-06-t.jpg" alt="Mural de rua com coral, tentáculos e círculos coloridos" width="1091" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-03.jpg" data-lb="elementos" style="--ar:1.262"><img src="img/elementos/elementos-03-t.jpg" alt="Mural com criaturas, flores do espaço e retrato" width="808" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-09.jpg" data-lb="elementos" style="--ar:0.702"><img src="img/elementos/elementos-09-t.jpg" alt="Pintura na lateral de um ônibus" width="449" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-22.jpg" data-lb="elementos" style="--ar:1.389"><img src="img/elementos/elementos-22-t.jpg" alt="Criatura em tapumes de madeira, entre casas de bloco" width="889" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-12.jpg" data-lb="elementos" style="--ar:1.172"><img src="img/elementos/elementos-12-t.jpg" alt="Criatura em parede de cimento queimado" width="750" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-16.jpg" data-lb="elementos" style="--ar:1.148"><img src="img/elementos/elementos-16-t.jpg" alt="Mural com criaturas laranja sobre fundo azul e verde" width="735" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-11.jpg" data-lb="elementos" style="--ar:1.877"><img src="img/elementos/elementos-11-t.jpg" alt="Muro de tijolo com criaturas e bolhas" width="1201" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-20.jpg" data-lb="elementos" style="--ar:1.281"><img src="img/elementos/elementos-20-t.jpg" alt="Girassol e criatura debaixo do viaduto" width="820" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-07.jpg" data-lb="elementos" style="--ar:0.827"><img src="img/elementos/elementos-07-t.jpg" alt="Criatura na parede de concreto, acima da queda d'água" width="529" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-08.jpg" data-lb="elementos" style="--ar:1.005"><img src="img/elementos/elementos-08-t.jpg" alt="Criatura descendo até a água, debaixo de uma ponte" width="643" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-13.jpg" data-lb="elementos" style="--ar:1.002"><img src="img/elementos/elementos-13-t.jpg" alt="Pedra pintada à beira do rio, no meio da mata" width="641" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-14.jpg" data-lb="elementos" style="--ar:1.0"><img src="img/elementos/elementos-14-t.jpg" alt="Criatura contornando a escada de um muro" width="640" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-15.jpg" data-lb="elementos" style="--ar:1.0"><img src="img/elementos/elementos-15-t.jpg" alt="Criatura passando por trás da árvore" width="640" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-17.jpg" data-lb="elementos" style="--ar:1.172"><img src="img/elementos/elementos-17-t.jpg" alt="Criatura e personagem em muro de tijolo" width="750" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-19.jpg" data-lb="elementos" style="--ar:1.0"><img src="img/elementos/elementos-19-t.jpg" alt="Criatura atravessando o Córrego Novo" width="627" height="627" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-18.jpg" data-lb="elementos" style="--ar:1.739"><img src="img/elementos/elementos-18-t.jpg" alt="Bloco de concreto largado no lixo, virado criatura" width="1113" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-21.jpg" data-lb="elementos" style="--ar:0.97"><img src="img/elementos/elementos-21-t.jpg" alt="Entulho pintado: a criatura se espalha pelos destroços" width="621" height="640" loading="lazy" decoding="async"></a>
+      </div>
+        <div class="pasta-fim">
+          <p>Gostou de alguma? Toque na foto e peça uma parecida pelo WhatsApp.</p>
+          <div class="pasta-acoes">
+            <a class="btn btn-branco" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp</a>
+            <a class="btn btn-linha-branca" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Mais no Instagram</a>
+          </div>
+        </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="pasta-aberta" id="murais" aria-labelledby="t-murais">
+  <div class="barra"><div class="caixa barra-in"><button class="voltar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Voltar</button><span class="logo">Dom Graffiti SP</span></div></div>
+  <div class="pasta-corpo">
+    <div class="caixa">
+      <div class="cab">
+        <h2 id="t-murais">Murais</h2>
+        <p class="conta">17 fotos</p>
+      </div>
+      <p class="intro">Os trabalhos grandes: fachada de casa e de loja, lateral de prédio, pilar de viaduto e muro de ponta a ponta. Para pedir um, mande a foto da parede e a medida.</p>
+      <div class="fileiras">
+        <div class="fila">
+          <a href="img/site/pilar.jpg" data-lb="murais" style="--ar:0.750"><img src="img/site/pilar-900.jpg" alt="Pilar de viaduto pintado de cima a baixo, com letras vermelhas e amarelas sobre fundo preto" width="750" height="1000" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-42.jpg" data-lb="murais" style="--ar:1.333"><img src="img/letras/letras-42-t.jpg" alt="Empena de prédio com três peças de letras, lado a lado" width="800" height="600" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-30.jpg" data-lb="murais" style="--ar:1.316"><img src="img/elementos/elementos-30-t.jpg" alt="Mural na lateral de um prédio, visto da rua" width="842" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-26.jpg" data-lb="murais" style="--ar:1.339"><img src="img/elementos/elementos-26-t.jpg" alt="Loja de esquina pintada do telhado à calçada" width="857" height="640" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-23.jpg" data-lb="murais" style="--ar:1.023"><img src="img/elementos/elementos-23-t.jpg" alt="Fachada de sobrado pintada inteira, até o portão da garagem" width="655" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-01.jpg" data-lb="murais" style="--ar:1.172"><img src="img/elementos/elementos-01-t.jpg" alt="Esquina pintada dos dois lados" width="750" height="640" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-24.jpg" data-lb="murais" style="--ar:1.259"><img src="img/elementos/elementos-24-t.jpg" alt="Fachada de casa com arco-íris, planetas e criaturas" width="806" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-04.jpg" data-lb="murais" style="--ar:0.802"><img src="img/elementos/elementos-04-t.jpg" alt="Lateral de sobrado pintada até o telhado" width="513" height="640" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-06.jpg" data-lb="murais" style="--ar:1.705"><img src="img/elementos/elementos-06-t.jpg" alt="Mural de rua com coral, tentáculos e círculos coloridos" width="1091" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-03.jpg" data-lb="murais" style="--ar:1.262"><img src="img/elementos/elementos-03-t.jpg" alt="Mural com criaturas, flores do espaço e retrato" width="808" height="640" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-16.jpg" data-lb="murais" style="--ar:1.148"><img src="img/elementos/elementos-16-t.jpg" alt="Mural com criaturas laranja sobre fundo azul e verde" width="735" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-27.jpg" data-lb="murais" style="--ar:1.663"><img src="img/elementos/elementos-27-t.jpg" alt="Muro de estacionamento com arco-íris e criaturas azuis e verdes" width="1064" height="640" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-28.jpg" data-lb="murais" style="--ar:1.803"><img src="img/elementos/elementos-28-t.jpg" alt="Mural recém-terminado, com as latas de spray ainda no chão" width="1154" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-16.jpg" data-lb="murais" style="--ar:1.333"><img src="img/letras/letras-16-t.jpg" alt="Letras em vermelho, laranja e amarelo debaixo de um viaduto" width="800" height="600" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fila">
+          <a href="img/elementos/elementos-11.jpg" data-lb="murais" style="--ar:1.877"><img src="img/elementos/elementos-11-t.jpg" alt="Muro de tijolo com criaturas e bolhas" width="1201" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/elementos/elementos-02.jpg" data-lb="murais" style="--ar:0.839"><img src="img/elementos/elementos-02-t.jpg" alt="Parede interna com galáxia, arco-íris e criaturas" width="537" height="640" loading="lazy" decoding="async"></a>
+          <a href="img/letras/letras-10.jpg" data-lb="murais" style="--ar:1.333"><img src="img/letras/letras-10-t.jpg" alt="Letras em fogo entre planetas, em muro preto" width="1200" height="900" loading="lazy" decoding="async"></a>
+        </div>
+      </div>
+        <div class="pasta-fim">
+          <p>Tem uma parede grande? Toque na foto e peça um mural assim pelo WhatsApp.</p>
+          <div class="pasta-acoes">
+            <a class="btn btn-branco" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp</a>
+            <a class="btn btn-linha-branca" href="https://www.instagram.com/dom_graffitisp/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Mais no Instagram</a>
+          </div>
+        </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="lb" aria-label="Foto ampliada">
+  <div class="lb-palco">
+    <div class="lb-foto"><img alt="" id="lb-img"></div>
+    <div class="lb-pe">
+      <p><span id="lb-leg"></span><span class="lb-n" id="lb-n"></span></p>
+      <a class="btn btn-branco" id="lb-wa" href="https://wa.me/5511944690096?text=Ol%C3%A1%2C%20Dom!%20Vi%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20de%20graffiti." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Quero uma assim</a>
+    </div>
+  </div>
+  <button class="lb-b lb-x" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-b lb-ant" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb-b lb-prox" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script>
+/* Pastas: cada uma abre numa tela própria, como outra página.
+   O voltar do celular também fecha a pasta. */
+(() => {
+  const pastas = { letras: document.getElementById("letras"), elementos: document.getElementById("elementos"), murais: document.getElementById("murais") };
+  const lb = document.getElementById("lb");
+  let origem = null;
+  function abrir(id, empurrar) {
+    const d = pastas[id];
+    if (!d || d.open) return;
+    Object.values(pastas).forEach(o => o.open && o.close());
+    origem = document.activeElement;
+    d.showModal();
+    d.scrollTop = 0;
+    if (empurrar && location.hash !== "#" + id) history.pushState({ pasta: id }, "", "#" + id);
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest('[data-pasta], a[href="#letras"], a[href="#elementos"], a[href="#murais"]');
+    if (!b) return;
+    e.preventDefault();
+    abrir(b.dataset.pasta || b.getAttribute("href").slice(1), true);
+  });
+  Object.values(pastas).forEach(d => {
+    d.querySelector(".voltar").addEventListener("click", () => d.close());
+    d.addEventListener("close", () => {
+      if (location.hash === "#" + d.id) {
+        if (history.state && history.state.pasta === d.id) history.back();
+        else history.replaceState(null, "", location.pathname + location.search);
+      }
+      if (origem && origem.focus) origem.focus();
+    });
+  });
+  addEventListener("popstate", () => {
+    const id = location.hash.slice(1);
+    if (pastas[id]) return abrir(id, false);
+    if (lb.open) lb.close();
+    Object.values(pastas).forEach(o => o.open && o.close());
+  });
+  if (pastas[location.hash.slice(1)]) abrir(location.hash.slice(1), false);
+})();
+
+/* Foto ampliada */
+(() => {
+  const lb = document.getElementById("lb"), img = document.getElementById("lb-img");
+  const leg = document.getElementById("lb-leg"), num = document.getElementById("lb-n"), wa = document.getElementById("lb-wa");
+  const FONE = "5511944690096";
+  let grupo = [], i = 0, origem = null;
+  const cache = new Map();
+  const carregar = href => {
+    if (!cache.has(href)) { const im = new Image(); im.decoding = "async"; im.src = href; cache.set(href, im); }
+    return cache.get(href);
+  };
+  function mostrar(k) {
+    i = (k + grupo.length) % grupo.length;
+    const a = grupo[i], mini = a.querySelector("img"), alt = mini.alt;
+    img.src = mini.currentSrc || mini.src; img.alt = alt;
+    leg.textContent = alt; num.textContent = `${i + 1} de ${grupo.length}`;
+    wa.href = `https://wa.me/${FONE}?text=` + encodeURIComponent(`Olá, Dom! Vi no site a foto "${alt}" e quero um orçamento.`);
+    const grande = carregar(a.href), alvo = a.href;
+    const trocar = () => { if (grupo[i] && grupo[i].href === alvo) img.src = alvo; };
+    grande.complete && grande.naturalWidth ? trocar() : grande.decode().then(trocar, () => {});
+    [i + 1, i - 1].forEach(v => carregar(grupo[(v + grupo.length) % grupo.length].href));
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-lb]");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    origem = a;
+    grupo = [...document.querySelectorAll(`a[data-lb="${a.dataset.lb}"]`)];
+    mostrar(grupo.indexOf(a));
+    lb.showModal();
+  });
+  lb.querySelector(".lb-x").addEventListener("click", () => lb.close());
+  lb.querySelector(".lb-ant").addEventListener("click", () => mostrar(i - 1));
+  lb.querySelector(".lb-prox").addEventListener("click", () => mostrar(i + 1));
+  lb.addEventListener("click", e => { if (e.target === lb || e.target.classList.contains("lb-palco") || e.target.classList.contains("lb-foto")) lb.close(); });
+  lb.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); mostrar(i + 1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); mostrar(i - 1); }
+  });
+  lb.addEventListener("close", () => { img.removeAttribute("src"); if (origem) origem.focus(); });
+  let x0 = null, y0 = 0;
+  lb.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") { x0 = e.clientX; y0 = e.clientY; } });
+  lb.addEventListener("pointerup", e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) mostrar(i + (dx < 0 ? 1 : -1));
+  });
+})();
+
+/* Pedido de orçamento: monta a mensagem e abre no WhatsApp. Nada é guardado. */
+(() => {
+  const f = document.getElementById("form-pedido");
+  if (!f) return;
+  const enviar = document.getElementById("pedido-enviar");
+  const erro = document.getElementById("pedido-erro");
+  const grupo = f.querySelector(".grupo-tipo");
+  const campo = n => (f.elements[n] && f.elements[n].value || "").trim();
+  const marcado = n => { const e = f.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; };
+  function mensagem() {
+    const l = ["Olá, Dom! Vi seu site e quero um orçamento."];
+    const tipo = marcado("tipo"), estilo = marcado("estilo"), quando = marcado("quando");
+    const larg = campo("largura"), alt = campo("altura");
+    if (tipo) l.push("O que pintar: " + tipo);
+    if (estilo) l.push("Estilo: " + estilo);
+    if (larg || alt) l.push("Tamanho: " + [larg && larg + " m de largura", alt && alt + " m de altura"].filter(Boolean).join(" × "));
+    if (marcado("alto")) l.push("Trabalho no alto: " + marcado("alto"));
+    if (campo("onde")) l.push("Onde: " + campo("onde"));
+    if (quando) l.push("Para quando: " + quando);
+    if (campo("detalhes")) l.push("Mais detalhes: " + campo("detalhes"));
+    if (campo("nome")) l.push("Meu nome: " + campo("nome"));
+    l.push("Vou mandar as fotos do lugar aqui na conversa.");
+    return "https://wa.me/5511944690096?text=" + encodeURIComponent(l.join("\n"));
+  }
+  function atualizar() {
+    enviar.href = mensagem();
+    if (marcado("tipo")) { erro.hidden = true; grupo.removeAttribute("aria-invalid"); }
+  }
+  f.addEventListener("input", atualizar);
+  f.addEventListener("change", atualizar);
+  enviar.addEventListener("click", e => {
+    if (!marcado("tipo")) {
+      e.preventDefault();
+      erro.hidden = false;
+      grupo.setAttribute("aria-invalid", "true");
+      f.querySelector('input[name="tipo"]').focus();
+      return;
+    }
+    enviar.href = mensagem();
+  });
+  f.addEventListener("submit", e => { e.preventDefault(); enviar.click(); });
+  atualizar();
+})();
+</script>
+<script>
+(function () {
+  var h = document.documentElement;
+  if (!h.classList.contains('carregando')) return;
+  var tela = document.querySelector('.carga'), frase = document.getElementById('carga-frase'), barra = document.querySelector('.carga-barra i');
+  var resto = ['Descendo de rapel', 'Subindo na cadeirinha', 'Pintando portas de aço', 'Fazendo as letras', 'Pintando o muro', 'Pintando a chapa', 'Riscando o desenho', 'Fechando a fachada'];
+  for (var k = resto.length - 1; k > 0; k--) { var r = Math.floor(Math.random() * (k + 1)), x = resto[k]; resto[k] = resto[r]; resto[r] = x; }
+  var frases = ['Agitando a lata'].concat(resto.slice(0, 3)), passo = 650, total = frases.length * passo, i = 0, fechado = false, carregou = document.readyState === 'complete', tempo = false;
+  frase.textContent = frases[0] + '...';
+  barra.style.animationDuration = total + 'ms';
+  var troca = setInterval(function () { i++; if (i < frases.length) frase.textContent = frases[i] + '...'; }, passo);
+  function fim() {
+    if (fechado) return; fechado = true; clearInterval(troca);
+    var rapido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    h.classList.add('carga-indo');
+    setTimeout(function () { h.classList.remove('carregando', 'carga-indo'); }, rapido ? 0 : 360);
+  }
+  function tenta() { if (carregou && tempo) fim(); }
+  window.addEventListener('load', function () { carregou = true; tenta(); });
+  setTimeout(function () { tempo = true; tenta(); }, total);
+  setTimeout(fim, total + 2500);
+  tela.addEventListener('click', fim);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') fim(); }, { once: true });
+})();
+</script>
+</body>
+</html>
